@@ -58,27 +58,7 @@ const services = [
 export default function LayananPage() {
   return (
     <main className="min-h-screen bg-[#F1F5FA] text-[#142B4A]">
-      <nav className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <Link href="/" className="text-2xl font-black tracking-tight">
-            KREASIKA<span className="text-[#6686AC]">.</span>
-          </Link>
 
-          <div className="hidden items-center gap-8 text-sm font-medium md:flex">
-            <Link href="/" className="hover:text-[#6686AC]">Beranda</Link>
-            <Link href="/layanan" className="text-[#6686AC]">Layanan</Link>
-            <Link href="/harga" className="hover:text-[#6686AC]">Harga</Link>
-            <Link href="/portofolio" className="hover:text-[#6686AC]">Portofolio</Link>
-          </div>
-
-          <Link
-            href="/login"
-            className="rounded-full bg-[#142B4A] px-6 py-3 text-sm font-semibold text-white hover:bg-[#24466D]"
-          >
-            Masuk
-          </Link>
-        </div>
-      </nav>
 
       <section className="mx-auto max-w-7xl px-6 pb-16 pt-20">
         <p className="mb-4 text-sm font-bold tracking-[0.25em] text-[#6686AC]">
@@ -188,3 +168,4 @@ export default function LayananPage() {
     </main>
   );
 }
+

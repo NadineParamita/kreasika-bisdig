@@ -57,52 +57,6 @@ const packages = [
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-white text-[#142B4A]">
-      {/* HEADER */}
-      <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur">
-        <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <Link href="/" className="text-2xl font-black tracking-tight">
-            KREASI<span className="text-[#6686AC]">KA.</span>
-          </Link>
-
-          <div className="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
-            <Link href="/" className="text-[#142B4A]">
-              Beranda
-            </Link>
-            <Link href="/layanan" className="transition hover:text-[#6686AC]">
-              Layanan
-            </Link>
-            <Link href="/harga" className="transition hover:text-[#6686AC]">
-              Harga
-            </Link>
-            <Link href="/portofolio" className="transition hover:text-[#6686AC]">
-              Portofolio
-            </Link>
-          </div>
-
-          <div className="flex items-center gap-2 sm:gap-3">
-            <Link
-              href="/login"
-              className="rounded-full border border-[#142B4A] px-4 py-2.5 text-xs font-semibold text-[#142B4A] transition hover:bg-[#EAF0F7] sm:px-5 sm:text-sm"
-            >
-              Masuk
-            </Link>
-
-            <Link
-              href="/daftar"
-              className="rounded-full bg-[#142B4A] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#24466F] sm:px-5 sm:text-sm"
-            >
-              Daftar
-            </Link>
-
-            <Link
-              href="/admin/dashboard"
-              className="hidden rounded-full bg-[#6686AC] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#142B4A] lg:inline-block"
-            >
-              Login Admin
-            </Link>
-          </div>
-        </nav>
-      </header>
 
       {/* HERO */}
       <section className="overflow-hidden bg-[#F1F5FA]">
@@ -441,3 +395,4 @@ export default function HomePage() {
     </main>
   );
 }
+
