@@ -1,4 +1,5 @@
-﻿import Link from "next/link";
+﻿
+import Link from "next/link";
 
 const services = [
   {
@@ -56,6 +57,7 @@ const packages = [
 export default function HomePage() {
   return (
     <main className="min-h-screen bg-white text-[#142B4A]">
+      {/* HEADER */}
       <header className="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur">
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
           <Link href="/" className="text-2xl font-black tracking-tight">
@@ -63,21 +65,46 @@ export default function HomePage() {
           </Link>
 
           <div className="hidden items-center gap-8 text-sm font-medium text-slate-600 md:flex">
-            <Link href="/" className="text-[#142B4A]">Beranda</Link>
-            <Link href="/layanan" className="transition hover:text-[#6686AC]">Layanan</Link>
-            <Link href="/harga" className="transition hover:text-[#6686AC]">Harga</Link>
-            <Link href="/portofolio" className="transition hover:text-[#6686AC]">Portofolio</Link>
+            <Link href="/" className="text-[#142B4A]">
+              Beranda
+            </Link>
+            <Link href="/layanan" className="transition hover:text-[#6686AC]">
+              Layanan
+            </Link>
+            <Link href="/harga" className="transition hover:text-[#6686AC]">
+              Harga
+            </Link>
+            <Link href="/portofolio" className="transition hover:text-[#6686AC]">
+              Portofolio
+            </Link>
           </div>
 
-          <Link
-            href="/login"
-            className="rounded-full bg-[#142B4A] px-6 py-3 text-sm font-semibold text-white transition hover:bg-[#24466F]"
-          >
-            Masuk
-          </Link>
+          <div className="flex items-center gap-2 sm:gap-3">
+            <Link
+              href="/login"
+              className="rounded-full border border-[#142B4A] px-4 py-2.5 text-xs font-semibold text-[#142B4A] transition hover:bg-[#EAF0F7] sm:px-5 sm:text-sm"
+            >
+              Masuk
+            </Link>
+
+            <Link
+              href="/daftar"
+              className="rounded-full bg-[#142B4A] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#24466F] sm:px-5 sm:text-sm"
+            >
+              Daftar
+            </Link>
+
+            <Link
+              href="/admin/dashboard"
+              className="hidden rounded-full bg-[#6686AC] px-4 py-2.5 text-xs font-semibold text-white transition hover:bg-[#142B4A] lg:inline-block"
+            >
+              Login Admin
+            </Link>
+          </div>
         </nav>
       </header>
 
+      {/* HERO */}
       <section className="overflow-hidden bg-[#F1F5FA]">
         <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-20 md:grid-cols-2 md:py-28">
           <div>
@@ -137,7 +164,9 @@ export default function HomePage() {
                 <div className="mt-8 flex h-56 items-center justify-center rounded-2xl bg-gradient-to-br from-[#B9CDE3] via-[#EAF0F7] to-[#6686AC]">
                   <div className="text-center">
                     <div className="mx-auto flex h-24 w-24 items-center justify-center rounded-3xl bg-white/80 shadow-xl">
-                      <span className="text-5xl font-black text-[#142B4A]">K.</span>
+                      <span className="text-5xl font-black text-[#142B4A]">
+                        K.
+                      </span>
                     </div>
                     <p className="mt-5 text-lg font-bold text-[#142B4A]">
                       Create Something Great
@@ -147,7 +176,9 @@ export default function HomePage() {
                 <div className="mt-6 flex items-center justify-between">
                   <div>
                     <p className="font-bold text-[#142B4A]">Kreasika Studio</p>
-                    <p className="text-xs text-slate-500">Creative Partner for Business</p>
+                    <p className="text-xs text-slate-500">
+                      Creative Partner for Business
+                    </p>
                   </div>
                   <span className="rounded-full bg-[#142B4A] px-4 py-2 text-xs font-semibold text-white">
                     Explore
@@ -162,10 +193,13 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* LAYANAN */}
       <section id="layanan" className="mx-auto max-w-7xl px-6 py-24">
         <div className="mb-12 flex flex-wrap items-end justify-between gap-5">
           <div>
-            <p className="text-sm font-bold tracking-widest text-[#6686AC]">WHAT WE OFFER</p>
+            <p className="text-sm font-bold tracking-widest text-[#6686AC]">
+              WHAT WE OFFER
+            </p>
             <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">
               Solusi Kreatif untuk Bisnis
             </h2>
@@ -174,7 +208,10 @@ export default function HomePage() {
               dan menarik perhatian pelanggan.
             </p>
           </div>
-          <Link href="/layanan" className="font-bold text-[#6686AC] hover:text-[#142B4A]">
+          <Link
+            href="/layanan"
+            className="font-bold text-[#6686AC] hover:text-[#142B4A]"
+          >
             Lihat semua layanan →
           </Link>
         </div>
@@ -186,24 +223,37 @@ export default function HomePage() {
               key={service.number}
               className="group rounded-2xl border border-slate-200 p-7 transition hover:-translate-y-2 hover:border-[#9BB2CE] hover:shadow-xl"
             >
-              <p className="text-sm font-bold text-[#6686AC]">{service.number}</p>
+              <p className="text-sm font-bold text-[#6686AC]">
+                {service.number}
+              </p>
               <div className="my-8 flex h-14 w-14 items-center justify-center rounded-2xl bg-[#EAF0F7] text-xl font-black text-[#142B4A] transition group-hover:bg-[#142B4A] group-hover:text-white">
                 {service.number}
               </div>
-              <p className="text-xs font-semibold tracking-wide text-[#6686AC]">{service.tag}</p>
+              <p className="text-xs font-semibold tracking-wide text-[#6686AC]">
+                {service.tag}
+              </p>
               <h3 className="mt-3 text-xl font-bold">{service.title}</h3>
-              <p className="mt-3 text-sm leading-7 text-slate-500">{service.description}</p>
-              <p className="mt-6 text-sm font-bold text-[#142B4A]">Pelajari layanan →</p>
+              <p className="mt-3 text-sm leading-7 text-slate-500">
+                {service.description}
+              </p>
+              <p className="mt-6 text-sm font-bold text-[#142B4A]">
+                Pelajari layanan →
+              </p>
             </Link>
           ))}
         </div>
       </section>
 
+      {/* PAKET HARGA */}
       <section className="bg-[#F1F5FA] px-6 py-24">
         <div className="mx-auto max-w-7xl">
           <div className="text-center">
-            <p className="text-sm font-bold tracking-widest text-[#6686AC]">OUR PACKAGES</p>
-            <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">Pilih Paket yang Tepat</h2>
+            <p className="text-sm font-bold tracking-widest text-[#6686AC]">
+              OUR PACKAGES
+            </p>
+            <h2 className="mt-3 text-3xl font-extrabold md:text-4xl">
+              Pilih Paket yang Tepat
+            </h2>
             <p className="mx-auto mt-4 max-w-xl leading-7 text-slate-500">
               Mulai kembangkan visual bisnis dengan pilihan paket kreatif
               yang menyesuaikan kebutuhan dan anggaran Anda.
@@ -215,7 +265,9 @@ export default function HomePage() {
               <div
                 key={item.name}
                 className={`relative flex flex-col rounded-3xl bg-white p-8 shadow-sm ${
-                  item.popular ? "border-2 border-[#6686AC] shadow-xl md:-translate-y-3" : "border border-slate-200"
+                  item.popular
+                    ? "border-2 border-[#6686AC] shadow-xl md:-translate-y-3"
+                    : "border border-slate-200"
                 }`}
               >
                 {item.popular && (
@@ -224,7 +276,9 @@ export default function HomePage() {
                   </span>
                 )}
                 <h3 className="text-xl font-bold">{item.name}</h3>
-                <p className="mt-3 text-sm text-slate-500">{item.description}</p>
+                <p className="mt-3 text-sm text-slate-500">
+                  {item.description}
+                </p>
                 <p className="mt-7 text-3xl font-extrabold">{item.price}</p>
                 <div className="my-7 h-px bg-slate-200" />
                 <ul className="flex-1 space-y-4 text-sm text-slate-600">
@@ -250,14 +304,19 @@ export default function HomePage() {
           </div>
           <p className="mt-8 text-center text-sm text-slate-500">
             Ingin melihat detail paket lainnya?{" "}
-            <Link href="/harga" className="font-bold text-[#6686AC]">Lihat semua harga</Link>
+            <Link href="/harga" className="font-bold text-[#6686AC]">
+              Lihat semua harga
+            </Link>
           </p>
         </div>
       </section>
 
+      {/* WHY KREASIKA */}
       <section className="mx-auto grid max-w-7xl items-center gap-12 px-6 py-24 md:grid-cols-2">
         <div>
-          <p className="text-sm font-bold tracking-widest text-[#6686AC]">WHY KREASIKA?</p>
+          <p className="text-sm font-bold tracking-widest text-[#6686AC]">
+            WHY KREASIKA?
+          </p>
           <h2 className="mt-3 text-3xl font-extrabold leading-tight md:text-4xl">
             Bukan Sekadar Visual, Tetapi Cerita untuk Brand Anda.
           </h2>
@@ -266,7 +325,10 @@ export default function HomePage() {
             menghadirkan solusi visual yang sesuai dengan karakter dan
             kebutuhan setiap bisnis.
           </p>
-          <Link href="/layanan" className="mt-8 inline-block rounded-xl bg-[#142B4A] px-7 py-4 font-bold text-white hover:bg-[#24466F]">
+          <Link
+            href="/layanan"
+            className="mt-8 inline-block rounded-xl bg-[#142B4A] px-7 py-4 font-bold text-white hover:bg-[#24466F]"
+          >
             Kenali Layanan Kami
           </Link>
         </div>
@@ -275,68 +337,103 @@ export default function HomePage() {
           <div className="rounded-3xl bg-[#142B4A] p-7 text-white">
             <p className="text-3xl font-extrabold">01</p>
             <h3 className="mt-12 text-lg font-bold">Mudah</h3>
-            <p className="mt-2 text-sm leading-6 text-white/70">Pilih layanan dan pesan dalam satu platform.</p>
+            <p className="mt-2 text-sm leading-6 text-white/70">
+              Pilih layanan dan pesan dalam satu platform.
+            </p>
           </div>
           <div className="mt-10 rounded-3xl bg-[#EAF0F7] p-7">
             <p className="text-3xl font-extrabold">02</p>
             <h3 className="mt-12 text-lg font-bold">Terhubung</h3>
-            <p className="mt-2 text-sm leading-6 text-slate-500">Terhubung dengan mitra kreatif.</p>
+            <p className="mt-2 text-sm leading-6 text-slate-500">
+              Terhubung dengan mitra kreatif.
+            </p>
           </div>
           <div className="rounded-3xl bg-[#EAF0F7] p-7">
             <p className="text-3xl font-extrabold">03</p>
             <h3 className="mt-12 text-lg font-bold">Terarah</h3>
-            <p className="mt-2 text-sm leading-6 text-slate-500">Proses pesanan lebih terorganisir.</p>
+            <p className="mt-2 text-sm leading-6 text-slate-500">
+              Proses pesanan lebih terorganisir.
+            </p>
           </div>
           <div className="mt-10 rounded-3xl bg-[#6686AC] p-7 text-white">
             <p className="text-3xl font-extrabold">04</p>
             <h3 className="mt-12 text-lg font-bold">Berkualitas</h3>
-            <p className="mt-2 text-sm leading-6 text-white/80">Fokus pada hasil kreatif yang maksimal.</p>
+            <p className="mt-2 text-sm leading-6 text-white/80">
+              Fokus pada hasil kreatif yang maksimal.
+            </p>
           </div>
         </div>
       </section>
 
+      {/* CTA */}
       <section className="px-6 pb-24">
         <div className="mx-auto max-w-7xl overflow-hidden rounded-[2rem] bg-[#142B4A] px-8 py-16 text-center text-white md:px-16">
-          <p className="text-sm font-bold tracking-widest text-[#B9CDE3]">LET'S CREATE TOGETHER</p>
+          <p className="text-sm font-bold tracking-widest text-[#B9CDE3]">
+            LET'S CREATE TOGETHER
+          </p>
           <h2 className="mx-auto mt-5 max-w-3xl text-3xl font-extrabold md:text-5xl">
             Saatnya Membuat Brand Anda Lebih Menonjol.
           </h2>
           <p className="mx-auto mt-5 max-w-xl leading-7 text-white/70">
-            Temukan layanan kreatif yang tepat dan mulai wujudkan ide bisnis Anda bersama Kreasika.
+            Temukan layanan kreatif yang tepat dan mulai wujudkan ide bisnis
+            Anda bersama Kreasika.
           </p>
-          <Link href="/harga" className="mt-9 inline-block rounded-xl bg-white px-8 py-4 font-bold text-[#142B4A] transition hover:bg-[#EAF0F7]">
+          <Link
+            href="/harga"
+            className="mt-9 inline-block rounded-xl bg-white px-8 py-4 font-bold text-[#142B4A] transition hover:bg-[#EAF0F7]"
+          >
             Mulai Sekarang
           </Link>
         </div>
       </section>
 
+      {/* FOOTER */}
       <footer className="bg-[#0D1F36] px-6 py-12 text-white">
         <div className="mx-auto grid max-w-7xl gap-10 md:grid-cols-3">
           <div>
-            <p className="text-2xl font-black">KREASI<span className="text-[#9BB2CE]">KA.</span></p>
+            <p className="text-2xl font-black">
+              KREASI<span className="text-[#9BB2CE]">KA.</span>
+            </p>
             <p className="mt-4 max-w-sm text-sm leading-7 text-white/60">
               Creative service marketplace untuk membantu bisnis
               mengembangkan identitas visual yang lebih menarik.
             </p>
           </div>
+
           <div>
             <h3 className="font-bold">Navigasi</h3>
             <div className="mt-4 flex flex-col gap-3 text-sm text-white/60">
-              <Link href="/" className="hover:text-white">Beranda</Link>
-              <Link href="/layanan" className="hover:text-white">Layanan</Link>
-              <Link href="/harga" className="hover:text-white">Harga Paket</Link>
-              <Link href="/portofolio" className="hover:text-white">Portofolio</Link>
+              <Link href="/" className="hover:text-white">
+                Beranda
+              </Link>
+              <Link href="/layanan" className="hover:text-white">
+                Layanan
+              </Link>
+              <Link href="/harga" className="hover:text-white">
+                Harga Paket
+              </Link>
+              <Link href="/portofolio" className="hover:text-white">
+                Portofolio
+              </Link>
             </div>
           </div>
+
           <div>
             <h3 className="font-bold">Akun</h3>
             <div className="mt-4 flex flex-col gap-3 text-sm text-white/60">
-              <Link href="/login" className="hover:text-white">Login Pelanggan</Link>
-              <Link href="/register" className="hover:text-white">Daftar Akun</Link>
-              <Link href="/mitra" className="hover:text-white">Daftar Mitra</Link>
+              <Link href="/login" className="hover:text-white">
+                Masuk
+              </Link>
+              <Link href="/daftar" className="hover:text-white">
+                Daftar Pelanggan / Mitra
+              </Link>
+              <Link href="/admin/dashboard" className="hover:text-white">
+                Login Admin
+              </Link>
             </div>
           </div>
         </div>
+
         <div className="mx-auto mt-12 max-w-7xl border-t border-white/10 pt-6 text-center text-xs text-white/40">
           © 2026 Kreasika. All rights reserved.
         </div>
@@ -344,4 +441,3 @@ export default function HomePage() {
     </main>
   );
 }
-
